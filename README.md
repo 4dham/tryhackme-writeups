@@ -4,11 +4,13 @@
 
 This repo documents my TryHackMe journey, methodology, tools and key learnings. No flags / No spoilers - Just learning.
 
+**PNPT quick reference:** [THM-Jr-PT](./THM-Jr-PT/) - exam-day lookup pages for each topic, plus the study notes behind them.
+
 ## 🗂️ Rooms Completed
 
 | # | Room | Skills | Writeup |
 |---|---|---|---|
-| 1 | Jr Penetration Tester | Nmap, Burp, PrivEsc, Metasploit | [Read](./jr-pentester/) |
+| 1 | Jr Penetration Tester | Nmap, Burp, PrivEsc, Metasploit | [Read](./THM-Jr-PT/) |
 | 2 | Pre Security | Linux, Networking, Web | [Read](./pre-security/) |
 
 ## 📝 How I Write
