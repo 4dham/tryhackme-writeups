@@ -15,3 +15,6 @@ This repo documents my TryHackMe journey, methodology, tools and key learnings. 
 - No flags - Methodology only
 - Tools + Commands used
 - What I learned
+
+## 🎓 Certification
+- **Jr Penetration Tester Learning Path** - TryHackMe, 12 Dec 2026 (95 hours 25 minutes) - [Verify on TryHackMe](https://tryhackme.com/p/AdhamH)
