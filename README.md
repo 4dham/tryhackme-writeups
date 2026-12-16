@@ -1,6 +1,6 @@
-# TryHackMe Writeups - AdhamH | Top 3%
+# TryHackMe Writeups - AdhamH | Top 2%
 
-**Profile:** [TryHackMe](https://tryhackme.com/p/AdhamH)  | **GitHub:** [4dham](https://github.com/4dham) | **Rank:** Top 3% Worldwide
+**Profile:** [TryHackMe](https://tryhackme.com/p/AdhamH)  | **GitHub:** [4dham](https://github.com/4dham) | **Rank:** Top 2% Worldwide
 
 This repo documents my TryHackMe journey, methodology, tools and key learnings. No flags / No spoilers - Just learning.
 
