@@ -1,6 +1,6 @@
 # 🛡️ Pre-Security Path - Completed
 
-> My complete journey through TryHackMe Pre-Security | Top 9% Worldwide
+> My complete journey through TryHackMe Pre-Security | Top 2% Worldwide
 
 ## 🗺️ Full Roadmap - 100% Completed
 
@@ -38,7 +38,7 @@
 
 [**📄 Click to View Full Certificate**](https://github.com/4dham/tryhackme-writeups/blob/main/THM-ZZZ80T0PWD.pdf)
 
-> **AdhamH - Top 9% Worldwide - Pre-Security Completed**
+> **AdhamH - Top 2% Worldwide - Pre-Security Completed**
 > Certificate of Completion - Cyber Security Training
 
 ---
